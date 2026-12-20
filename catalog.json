@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "mirrors": [
+    {
+      "id": "github",
+      "name": "GitHub (Official)",
+      "urlPrefix": "https://github.com/Nuttx-TypeDriverFramework/"
+    }
+  ],
+  "packages": [
+    {
+      "name": "nuttx",
+      "displayName": "NuttX ICS",
+      "description": "Apache NuttX RTOS kernel with typed driver framework and CSConfig toolchain.",
+      "repo": "nuttx.git",
+      "tag": "v1.0.0",
+      "modules": [
+        "NuttX.kernel"
+      ]
+    },
+    {
+      "name": "apps",
+      "displayName": "NuttX Applications",
+      "description": "Apache NuttX built-in applications, NSH shell, and typed driver test suites.",
+      "repo": "apps.git",
+      "tag": "v1.0.0",
+      "modules": [
+        "NuttX.apps"
+      ]
+    },
+    {
+      "name": "ST",
+      "displayName": "STMicroelectronics",
+      "description": "STMicroelectronics STM32H7 series chip models, clock solvers, and typed peripheral drivers.",
+      "repo": "ST.git",
+      "tag": "v1.0.0",
+      "modules": [
+        "ST.stm32h7"
+      ]
+    },
+    {
+      "name": "ICS",
+      "displayName": "ICS Boards",
+      "description": "ICS STM32H723ZG and STM32H743XI hardware board definitions and default configurations.",
+      "repo": "ICS.git",
+      "tag": "v1.0.0",
+      "modules": [
+        "ICS.stm32h723zg",
+        "ICS.stm32h743xi"
+      ]
+    },
+    {
+      "name": "DotNet",
+      "displayName": "C# NativeAOT Typed Driver SDK",
+      "description": "NativeAOT C# typed driver SDK and stateless C ABI bridge for NuttX.",
+      "repo": "DotNet.git",
+      "tag": "v1.0.0",
+      "modules": [
+        "DotNet.typed-sdk"
+      ]
+    },
+    {
+      "name": "LVGL",
+      "displayName": "LVGL Graphics Library Module",
+      "description": "LVGL v9.6.1 embedded graphics library with typed display and touch input port.",
+      "repo": "LVGL.git",
+      "tag": "v9.6.1",
+      "modules": [
+        "LVGL.lvgl"
+      ]
+    },
+    {
+      "name": "Memory",
+      "displayName": "External Memory & Storage Devices",
+      "description": "External memory and storage MTD drivers (AT24Cxx I2C EEPROM, W25Qxx SPI/QSPI/OSPI NOR Flash).",
+      "repo": "Memory.git",
+      "tag": "v1.0.0",
+      "modules": [
+        "Memory.at24cxx",
+        "Memory.w25qxx"
+      ]
+    },
+    {
+      "name": "Network",
+      "displayName": "Network PHYs & External Network Devices",
+      "description": "YT8512H 10/100 Mbps RMII Ethernet PHY driver.",
+      "repo": "Network.git",
+      "tag": "v1.0.0",
+      "modules": [
+        "Network.yt8512h"
+      ]
+    },
+    {
+      "name": "Panels",
+      "displayName": "Display Panels & Touch Controllers",
+      "description": "Standard RGB LCD panel timing presets and capacitive touch controller drivers (GT9xx, FT5446U).",
+      "repo": "Panels.git",
+      "tag": "v1.0.0",
+      "modules": [
+        "Panels.presets",
+        "Panels.gt9xx",
+        "Panels.ft5446u"
+      ]
+    }
+  ]
+}
