@@ -9,9 +9,32 @@
   ],
   "packages": [
     {
+      "name": "CSConfig",
+      "displayName": "CSConfig Core Framework",
+      "description": "RTOS-agnostic C# configuration engine, strongly-typed hardware/DeviceTree model, codegen utilities, and host adapter contracts.",
+      "repo": "CSConfig.git",
+      "tag": "v1.0.0",
+      "modules": [
+        "CSConfig.Config",
+        "CSConfig.Hardware",
+        "CSConfig.Codegen",
+        "CSConfig.Hosting"
+      ]
+    },
+    {
+      "name": "CSConfig.NuttX",
+      "displayName": "CSConfig NuttX Host Plugin",
+      "description": "NuttX host adapter, peripheral family registry, and strongly-typed firmware/DTB emitters for CSConfig.",
+      "repo": "CSConfig.NuttX.git",
+      "tag": "v1.0.0",
+      "modules": [
+        "CSConfig.NuttX"
+      ]
+    },
+    {
       "name": "nuttx",
       "displayName": "NuttX ICS",
-      "description": "Apache NuttX RTOS kernel with typed driver framework and CSConfig toolchain.",
+      "description": "Apache NuttX RTOS kernel with typed driver framework.",
       "repo": "nuttx.git",
       "tag": "v1.0.0",
       "modules": [
