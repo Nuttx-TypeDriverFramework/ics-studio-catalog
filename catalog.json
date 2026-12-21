@@ -102,5 +102,15 @@
         "Panels.ft5446u"
       ]
     }
+  ],
+  "nativeaotSdks": [
+    {
+      "id": "Nuttx.NativeAot.Sdk",
+      "version": "1.0.0",
+      "displayName": "NuttX .NET 10 NativeAOT SDK",
+      "description": "Unified .NET 10 NativeAOT cross-compiler, MSBuild targets, BinMake tools, and prebuilt board runtimes for NuttX ARM targets.",
+      "repo": "nuttx-nativeaot-sdk.git",
+      "tag": "v1.0.0"
+    }
   ]
 }
