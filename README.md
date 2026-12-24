@@ -39,7 +39,6 @@ ics-studio-catalog/
   - `repoUrl` *(optional)*: Absolute Git URL override. When present, ICS Embedded Studio uses `repoUrl` directly instead of combining `mirror.urlPrefix + repo`.
   - `tag`: Default release Git tag (e.g. `v1.0.0`, `v9.6.1`).
   - `modules`: Exact list of module `id`s declared in each module's `module.icsmod`.
-- `nativeaotSdks`: List of installable **ICS .NET 10 NativeAOT SDK** releases (`ics-nativeaot-sdk.git`).
 
 ### Adding a Mirror (Gitee / Enterprise Gitea)
 
@@ -123,7 +122,6 @@ ics-studio-catalog/
   - `repoUrl`（可选）：绝对 Git 地址覆盖。若存在该字段，ICS 嵌入式工作台优先使用 `repoUrl`，不再使用 `mirror.urlPrefix + repo` 拼接。
   - `tag`：默认发布 Git tag（如 `v1.0.0`、`v9.6.1`）。
   - `modules`：包内各模块 `module.icsmod` 中声明的精确 `id` 列表。
-- `nativeaotSdks`：可安装的 **ICS .NET 10 NativeAOT SDK** 版本列表（`ics-nativeaot-sdk.git`）。
 
 ### 如何新增镜像源（Gitee / 内网 Gitea）
 

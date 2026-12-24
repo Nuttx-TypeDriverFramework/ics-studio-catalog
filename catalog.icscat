@@ -124,16 +124,18 @@
         "Panels.gt9xx",
         "Panels.ft5446u"
       ]
-    }
-  ],
-  "nativeaotSdks": [
+    },
     {
-      "id": "ICS.NativeAot.Sdk",
-      "version": "1.0.0",
-      "displayName": "ICS .NET 10 NativeAOT SDK",
+      "name": "ics-nativeaot-sdk",
+      "displayName": "ICS .NET 10 NativeAOT SDK & Reference Boards",
       "description": "Unified .NET 10 NativeAOT cross-compiler, MSBuild targets, BinMake tools, and prebuilt board runtimes for ICS embedded ARM targets.",
       "repo": "ics-nativeaot-sdk.git",
-      "tag": "v1.0.0"
+      "tag": "v1.0.0",
+      "modules": [
+        "ICS.NativeAot.Sdk",
+        "ICS.Board.stm32h723-aot-base",
+        "ICS.Board.stm32h743-aot-base"
+      ]
     }
   ]
 }
